@@ -5,7 +5,8 @@
 <br/>
 
 <div id="badges" align="center">
-  <a href="www.linkedin.com/in/artyom-ambartsumya-4b118823b">
+  <!-- href="www.linkedin.com/in/artyom-ambartsumya-4b118823b" -->
+  <a href="">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
   <a href="https://t.me/Anbu5656">
