@@ -89,10 +89,3 @@
 [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=TopCoderOne&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br/>
-
-✨ My works
-- [LeetCode](https://github.com/TopCoderOne/leetcode)
-- [Codewars](https://github.com/TopCoderOne/codewars)
-- [Wall clock](https://TopCoderOne.github.io/wall-clock)
-- [Email-template BI.ZONE](https://topcoderone.github.io/email-template-bizone)
-- [Todo-list-mindbox](https://todo-list-mindbox-psi.vercel.app)
